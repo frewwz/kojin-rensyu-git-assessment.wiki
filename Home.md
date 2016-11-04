@@ -32,8 +32,10 @@ Chrome でしか動きません。
 |食べ物|乗り物|
 |-----|----|
 |米|車|
-|味噌汁|自転車|  
+|味噌汁|自転車|
+|魚|船|  
   
+
 
 [にこにこ](http://www.nicovideo.jp)    
 ![http://uni.res.nimg.jp/img/zero_index/to_member_ja-jp.png?130702](http://uni.res.nimg.jp/img/zero_index/to_member_ja-jp.png?130702)
