@@ -29,4 +29,4 @@ Chrome でしか動きません。
 1. ２番
 1. ３番
 
-[にこにこ](www.nicovideo.jp)
+[にこにこ](http://www.nicovideo.jp)
