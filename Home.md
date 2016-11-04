@@ -29,5 +29,5 @@ Chrome でしか動きません。
 1. ２番
 1. ３番
 
-[にこにこ](http://www.nicovideo.jp)
-![http://uni.res.nimg.jp/img/zero_index/to_member_ja-jp.png?130702](gazou)
+[にこにこ](http://www.nicovideo.jp)  
+![http://uni.res.nimg.jp/img/zero_index/to_member_ja-jp.png?130702](http://uni.res.nimg.jp/img/zero_index/to_member_ja-jp.png?130702)
